@@ -1,0 +1,46 @@
+.page-container {
+  display: grid;
+  grid-template-rows: 20% 50% 30%;
+  width: 100%;
+  height: 100vh;
+  gap: 10px;
+}
+
+.title-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: aqua;
+}
+
+.board-container {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  gap: 5px;
+  background-color: bisque;
+}
+
+.board-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+}
+
+.square {
+  width: 30px;
+  height: 30px;
+  border: 2px solid black;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.keyword-container {
+  display: block;
+  height: 100%;
+  background-color: aquamarine;
+}
