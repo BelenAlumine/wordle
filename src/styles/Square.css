@@ -1,0 +1,11 @@
+.square {
+  width: 30px;
+  height: 30px;
+  border: 1px solid black;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  font-size: 15px;
+  background-color:  #c4c2c2;
+}
